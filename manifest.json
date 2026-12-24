@@ -1,0 +1,19 @@
+{
+  "name": "Le Royaume des Lettres",
+  "short_name": "Royaume Lettres",
+  "description": "Jeux éducatifs CP-CE1 adaptés aux enfants dyslexiques : lecture, écriture, maths, monde et anglais.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF2E1",
+  "theme_color": "#283569",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

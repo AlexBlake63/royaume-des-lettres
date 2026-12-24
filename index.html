@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Royaume Lettres">
+  <meta name="theme-color" content="#283569">
+  <meta name="description" content="Jeux éducatifs CP-CE1 adaptés aux enfants dyslexiques : lettres, lecture, écriture, maths, monde et anglais.">
+  <title>Le Royaume des Lettres</title>
+
+  <!-- Icône officielle et manifeste d'application installable -->
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Polices gratuites optimisées CP-CE1 & dyslexie -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Caveat:wght@600;700&family=Lexend:wght@400;500;600;700;800&family=Playwrite+FR+Moderne:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style principale -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="app">
+    <div class="boot-card">
+      <div class="boot-emoji">🏰</div>
+      <h1>Le Royaume des Lettres</h1>
+      <p>Chargement de ton aventure…</p>
+    </div>
+  </main>
+
+  <!-- Modules JavaScript -->
+  <script src="js/data.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/games.js" defer></script>
+  <script src="js/app.js" defer></script>
+
+  <!-- Activation du mode application & hors-ligne -->
+  <script>
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./sw.js").catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
